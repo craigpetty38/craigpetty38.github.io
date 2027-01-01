@@ -44,9 +44,25 @@
     });
   }
 
+  function syncEmailLink(selectEl) {
+    const emailLink = document.querySelector("[data-service-email]");
+    if (!emailLink) return;
+
+    const service = selectEl?.selectedOptions[0];
+    const subject = service?.value
+      ? `Android app project: ${service.textContent.trim()}`
+      : "Let's talk about an Android app";
+    const body = service?.value ? `Service: ${service.textContent.trim()}\n\n` : "";
+    emailLink.href = `mailto:cmp2470@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  }
+
   function init() {
     const selectEl = document.querySelector(SELECTOR);
-    applyServiceSelection(selectEl, readServiceParam());
+    if (selectEl) {
+      selectEl.addEventListener("change", () => syncEmailLink(selectEl));
+      applyServiceSelection(selectEl, readServiceParam());
+      syncEmailLink(selectEl);
+    }
     syncFromCtaClicks();
   }
 
