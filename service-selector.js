@@ -1,6 +1,6 @@
 (() => {
   const SELECTOR = '[data-service-select], select[name="service"], #service';
-  const ALLOWED_SERVICES = new Set(["audit", "redesign", "retainer", "ios-android"]);
+  const ALLOWED_SERVICES = new Set(["audit", "redesign", "retainer", "ios-android", "google-play-listing"]);
 
   function readServiceParam() {
     const searchParams = new URLSearchParams(window.location.search);
