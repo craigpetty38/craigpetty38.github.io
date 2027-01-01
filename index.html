@@ -25,14 +25,14 @@ footer{padding:27px 0 35px;display:flex;justify-content:space-between;gap:15px;c
 </head>
 <body>
 <header><div class="container nav">
-<nav class="navlinks" aria-label="Main navigation"><a href="#services">Services</a><a href="#about">About</a><a href="#credentials">Credentials</a><a class="button" href="#contact">Contact me ↗</a></nav>
+<nav class="navlinks" aria-label="Main navigation"><a href="#services">Services</a><a href="#about">About</a><a href="#credentials">Credentials</a></nav>
 </div></header>
 <main id="home">
 <div class="container hero">
 <div><div class="kicker">Freelance Android developer</div>
 <h1>Android apps, built properly.</h1>
 <p class="intro">I'm Craig, an independent Android developer. I help turn working ideas into useful apps, and keep existing apps reliable as they grow.</p>
-<div class="actions"><a class="button" href="mailto:cmp2470@gmail.com?subject=Android%20app%20project">Tell me what you're building ↗</a></div>
+<div class="actions"><a class="button" href="#services">Explore services</a></div>
 <div class="tags"><span class="tag">Kotlin</span><span class="tag">Android Studio</span><span class="tag">Jetpack Compose</span><span class="tag">iOS and android development</span></div>
 </div>
 <div class="art" aria-label="Illustration of a mobile app interface"><div class="phone"><div class="screen"><div class="notch"></div><div class="apphead"><span>YOUR WORKSPACE</span><span>•••</span></div><div class="welcome"><small>GOOD IDEAS START HERE</small><strong>Make it happen.</strong><small>One step at a time.</small></div><div class="minirow"><div class="minicard"><b>✓</b>Tasks</div><div class="minicard"><b>↗</b>Progress</div></div><div class="minirow"><div class="minicard"><b>◎</b>Insights</div><div class="minicard"><b>＋</b>New project</div></div></div></div><div class="float">● Built around your goals</div></div>
@@ -45,9 +45,7 @@ footer{padding:27px 0 35px;display:flex;justify-content:space-between;gap:15px;c
 <section id="process"><div class="container"><div class="sectiontop"><div><div class="kicker">How it works</div><h2>Simple from start to finish.</h2></div><p class="sectioncopy">You stay in the loop, with clear expectations and progress along the way.</p></div>
 <div class="steps"><div class="step"><b>STEP 01</b><h3>Talk through the idea</h3><p>We discuss your goals, users, must-have features, and timeline.</p></div><div class="step"><b>STEP 02</b><h3>Plan and build</h3><p>We agree on the scope and milestones, then I build and share progress.</p></div><div class="step"><b>STEP 03</b><h3>Review and deliver</h3><p>We test the work, polish details, and hand over the agreed deliverables.</p></div></div>
 </div></section>
-<section id="contact"><div class="container"><div class="contact"><div><div class="kicker">Have something in mind?</div><h2>Let's see if I can help.</h2><form id="contact-form" class="contact-form"><label for="service">Service</label><select id="service" name="service" data-service-select><option value="">Select a service</option><option value="audit">Conversion &amp; Speed Audit</option><option value="redesign">Marketing Site &amp; Redesign</option><option value="retainer">Ongoing Engineering Retainer</option><option value="ios-android">iOS and android development</option></select></form></div><a class="button" data-service-email href="mailto:cmp2470@gmail.com?subject=Let's%20talk%20about%20a%20project">Email Craig ↗</a></div></div></section>
 </main>
 <footer class="container"><span>© <span id="year"></span> Craig Petty · Freelance Android Developer</span><span>Available for freelance projects</span></footer>
-<script src="service-selector.js"></script>
 <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
 </body></html>
